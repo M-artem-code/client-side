@@ -5,6 +5,10 @@ import { SITE_DESCRIPTION, SITE_NAME } from '@/constants/seo.constants'
 
 import './globals.css'
 import { Providers } from './providers'
+import { Geist } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
 	title: {
@@ -20,7 +24,7 @@ export default function RootLayout({
 	children: React.ReactNode
 }>) {
 	return (
-		<html lang='ru'>
+		<html lang='ru' className={cn("font-sans", geist.variable)}>
 			<body className={GeistSans.variable}>
 				<Providers>{children}</Providers>
 			</body>
