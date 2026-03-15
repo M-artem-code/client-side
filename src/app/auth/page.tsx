@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Auth } from './Auth'
+import { Auth } from './auth'
 
 export const metadata: Metadata = {
 	title: 'Auth'
